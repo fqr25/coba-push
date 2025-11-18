@@ -1,0 +1,54 @@
+<html>
+<head>
+<title>Latihan 1</title>
+</head>
+<body>
+<h4>
+<center>
+<marquee bgcolor="black" behavior="alternate"scrollamount=20>
+<font color ="lightgrey">
+Profil saya </font>
+</h4>
+</marquee>
+</center>
+<hr>
+Nama:<i>M Fiqri Aqias A <br>
+</i>
+Alamat: Kopo <br>
+Rayon: Cisarua 5 <br>
+Jurusan: PPLG <br>
+<font color="red">
+<b>
+Kemampuan <br>
+</b>
+</font>
+<ol type=1>
+<li><strong>HTML</strong></li>
+<li>CSS</li>
+<li>Javascript</li>
+</ol>
+<center>
+<img src="abot yuu.jpg" width=250 height=250>
+<audio autoplay loop hidden>
+  <source src="About you.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+<button onclick="document.getElementById('bg-music').play()">Play music "About You" just tap here!</button>
+
+<audio id="bg-music" loop>
+  <source src="About you.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+    <script>
+        document.querySelector('.home').addEventListener('click', function() {
+            const audio = document.getElementById('bg-music');
+            if (audio.paused) {
+                audio.play();
+            } else {
+                audio.pause();
+            }
+        });
+    </script>
+</center>
+</body>
+</html>
